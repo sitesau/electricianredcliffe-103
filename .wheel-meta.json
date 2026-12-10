@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1176,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-103",
+  "project": "electrical-services-redcliffe-suburb-guide-91ff958ab1f807ec5285",
+  "parent_t1_ref": "electricianredcliffe-151",
+  "node_role": "feeder",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical services redcliffe suburb guide",
+  "intended_url": "http://electrical-services-redcliffe-suburb-guide-91ff958ab1f807ec5285.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "1c407d1a6d1acecc",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/electricianredcliffe-151/",
+      "anchor": "Electrical Services Redcliffe: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
